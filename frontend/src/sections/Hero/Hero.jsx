@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import SearchBar from '../../components/SearchBar/SearchBar';
+import foodVideo from '../../assets/videos/food.mp4';
 
 const Hero = () => {
   const navigate = useNavigate();
@@ -29,7 +30,7 @@ const Hero = () => {
           playsInline
           poster="" // fallback image if needed
         >
-          <source src="/src/assets/videos/food.mp4" type="video/mp4" />
+          <source src={foodVideo} type="video/mp4" />
 
           Your browser does not support the video tag.
         </video>
